@@ -1,0 +1,50 @@
+<br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">What are the main benefits of a flushing unit for an event with kids?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">A flushing toilet, like in our VIP unit, offers two key benefits for family-friendly events. First, it keeps the interior of the unit significantly cleaner and more pleasant for each user. Second, it provides a more familiar experience for young children who may be hesitant to use a standard non-flushing portable toilet.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How many people can a 4-station urinal unit effectively serve?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">A 4-station urinal is incredibly efficient. It can handle a continuous flow of users and can effectively service the same number of male guests as 3 to 4 individual standard portable toilets in the same time frame. This makes it an extremely powerful tool for reducing wait times at large events.</p>
+                <h4 class="template4 palooma" style="font-size:large;">For a campground, how often do you recommend servicing a portable toilet with a sink?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">For a busy campground, we typically recommend a service schedule of twice per week. This ensures the waste tank is managed, and just as importantly, allows us to refill the freshwater tank for the sink and restock the soap and paper towels, ensuring a consistently high-quality experience for your guests.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How does the crane-lifting process for a high-rise unit work?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Safety is our top priority. Our high-rise units are delivered with a certified lifting sling attached to their reinforced steel cage. Your licensed on-site crane operator is responsible for the lift, while our team ensures the unit is properly secured and prepared. We will coordinate with your site supervisor to ensure a smooth and safe placement.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What is your service guarantee for a long-term construction site rental?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We guarantee that your unit will be serviced on the scheduled day. Our GPS-tracked trucks and digital service records ensure reliability. Our service guarantee includes a complete pump-out of the tank, a thorough cleaning and sanitization of all interior surfaces, restocking of all supplies, and a final quality check by our technician.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What are the specific power requirements for a luxury restroom trailer?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Our luxury trailers typically require one to two dedicated 20-amp, 110-volt circuits (standard outlets) on separate breakers to power the lights, water pump, and climate control systems. We will discuss the specific requirements for your chosen trailer model well in advance to ensure your site is prepared.</p>
+                <div class="callalooma mx-auto"><a href="tel:801-441-6223">Click Here To Call Us (801) 441-6223</a></div>
+            </div>
+        </div>
+        </section>
+       </div>
+
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
